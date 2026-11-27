@@ -4,12 +4,12 @@ Project: **Peer-to-Peer Skill Exchange and Tutoring Platform — SDG 4: Quality 
 
 This map preserves the team's assigned responsibilities from the Phase 2 baseline reconstructed from earlier module prototypes. Integration, validation, database and dashboard work connect the modules; this document does not attribute generated implementation or Git commits to individual students.
 
-| Team member | University ID | C++ module | Shared data | Dashboard responsibility |
-| --- | --- | --- | --- | --- |
-| Nikunj Joshi | 25/SET/BCSE/137 | `StudentProfile` | `students` | Registration, directory, search, profile editing |
-| Khushi | 25/SET/BCSE/148 | `SkillListing` | `skill_listings` | Offer/Learn creation, filters, search, listing editing |
-| Mansi | 25/SET/BCSE/131 | `TutoringSession` | `tutoring_sessions` | Requests, tutor/learner validation, scheduling, status lifecycle |
-| Sumit Kumar | 25/SET/BCSE/145 | `FeedbackProgress` | `feedback`, `learning_progress` view | Eligible reviews, ratings, comments, completed learning hours |
+| Team member | C++ module | Shared data | Dashboard responsibility |
+| --- | --- | --- | --- |
+| Team member 1 | `StudentProfile` | `students` | Registration, directory, search, profile editing |
+| Team member 2 | `SkillListing` | `skill_listings` | Offer/Learn creation, filters, search, listing editing |
+| Team member 3 | `TutoringSession` | `tutoring_sessions` | Requests, tutor/learner validation, scheduling, status lifecycle |
+| Team member 4 | `FeedbackProgress` | `feedback`, `learning_progress` view | Eligible reviews, ratings, comments, completed learning hours |
 
 ## Shared integration
 

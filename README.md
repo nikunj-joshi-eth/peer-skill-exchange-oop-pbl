@@ -6,12 +6,12 @@ The Phase 2 console source was reconstructed from earlier documented module prot
 
 ## Team
 
-| Member | University ID | Module responsibility |
-| --- | --- | --- |
-| Nikunj Joshi | 25/SET/BCSE/137 | Student Profile Management |
-| Khushi | 25/SET/BCSE/148 | Skill Listings |
-| Mansi | 25/SET/BCSE/131 | Tutoring Session Management |
-| Sumit Kumar | 25/SET/BCSE/145 | Feedback and Learning Progress |
+| Member | Module responsibility |
+| --- | --- |
+| Team member 1 | Student Profile Management |
+| Team member 2 | Skill Listings |
+| Team member 3 | Tutoring Session Management |
+| Team member 4 | Feedback and Learning Progress |
 
 See [team responsibilities](docs/TEAM_CONTRIBUTIONS.md). These are assigned module responsibilities, not claims of individual Git authorship.
 
@@ -168,7 +168,7 @@ Read the [architecture](docs/ARCHITECTURE.md), [actual OOP concepts](docs/OOP_CO
 
 Current [limitations and future scope](docs/LIMITATIONS.md) include local access without roles, no overlap detection or timezone handling, unpaginated lists, snapshot refresh rather than live updates, and additive setup rather than database migrations. This finalization adds no authentication, external framework or unrelated feature.
 
-The mandatory university DOCX template has been supplied and a separate template-based report draft exists outside this source repository. Finalize it with actual screenshots and confirmed faculty details before submission. Release notes are in RELEASE_NOTES.md; complete the manual Windows demonstration and publish the verified release through GitHub. No fabricated screenshots are included.
+See [release notes](RELEASE_NOTES.md) and the [changelog](CHANGELOG.md) for the source release scope.
 
 ## Troubleshooting
 
@@ -186,3 +186,7 @@ The mandatory university DOCX template has been supplied and a separate template
 | Console text appears garbled | Use an appropriate terminal encoding; `chcp 65001` may help UTF-8 input/output. ASCII demonstration names avoid code-page differences. Unicode search remains limited. |
 
 A fresh source checkout contains no binaries, database or downloaded dependencies. The `-FetchSQLite` build creates `dependencies/` and `build/`; the initializer creates the database without sample records. Never copy an old binary into a submission as a substitute for a successful source build.
+
+## Licensing and dependencies
+
+The repository has no project license. The build downloads the public-domain SQLite amalgamation. The dashboard requires PHP with PDO SQLite and mbstring. GCC and G++ are build tools.

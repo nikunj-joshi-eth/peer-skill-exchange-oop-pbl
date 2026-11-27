@@ -1,10 +1,10 @@
 // Peer-to-Peer Skill Exchange and Tutoring Platform (SDG 4)
 // Reconstructed Phase 2 baseline from previously documented module prototypes.
 // Team contributions:
-// Nikunj Joshi (25/SET/BCSE/137): Student Profile Management
-// Khushi (25/SET/BCSE/148): Skill Listings
-// Mansi (25/SET/BCSE/131): Tutoring Session Management
-// Sumit Kumar (25/SET/BCSE/145): Feedback and Learning Progress
+// Team member 1: Student Profile Management
+// Team member 2: Skill Listings
+// Team member 3: Tutoring Session Management
+// Team member 4: Feedback and Learning Progress
 // Shared SQLite persistence; the original four module classes and menu are retained.
 
 #include <iostream>
