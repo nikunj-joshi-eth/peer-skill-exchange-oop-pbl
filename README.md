@@ -6,6 +6,8 @@ The Phase 2 console source was reconstructed from earlier documented module prot
 
 ## Team
 
+**PBL team contributor:** [Khushi (@khushi-gandhi1)](https://github.com/khushi-gandhi1). Khushi was a member of the academic project team; this acknowledgement records her participation without attributing individual Git commits or specific modules.
+
 | Member | Module responsibility |
 | --- | --- |
 | Team member 1 | Student Profile Management |
